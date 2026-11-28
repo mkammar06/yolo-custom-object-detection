@@ -1,0 +1,14 @@
+# Training outputs and downloaded weights (re-created by train.py)
+runs/
+*.pt
+*.cache
+
+# Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

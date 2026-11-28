@@ -1,0 +1,4 @@
+# Python 3.10-3.12 recommended
+ultralytics>=8.3   # YOLOv8 training/inference (installs torch, torchvision, opencv)
+matplotlib
+ipykernel          # only needed to run the notebook in VS Code / Jupyter
